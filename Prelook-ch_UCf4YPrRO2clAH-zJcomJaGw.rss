@@ -184,37 +184,5 @@
 <p><a href="https://www.youtube.com/watch?v=i6oF4m-enxg">https://www.youtube.com/watch?v=i6oF4m-enxg</a></p><p>我们找了 100 个人，戴着雷鸟 AI 眼镜生活了两个月。有人觉得方便，有人换回了原来的眼镜，也有人一边吐槽，一边继续用。它到底能帮上什么忙？戴一整天舒不舒服？能不能替代普通眼镜？这期视频，我们从大家每天遇到的小事说起，聊聊 AI 眼镜好用和不好用的地方，看看它适不适合成为你的下一副眼镜。</p>]]></content:encoded>
       <itunes:image href="https://i.ytimg.com/vi/i6oF4m-enxg/hqdefault.jpg"/>
       <pubDate>2026-11-02T03:41:20.000Z</pubDate>
-    </item><item>
-      <title><![CDATA[逻辑折叠韬芯片如何让产品体验更好？麒麟 9050 Pro深度解读]]></title>
-      <link>https://www.youtube.com/watch?v=zaH_Lvr1PmM</link>
-      <itunes:title><![CDATA[逻辑折叠韬芯片如何让产品体验更好？麒麟 9050 Pro深度解读]]></itunes:title>
-      <itunes:author><![CDATA[先看评测]]></itunes:author>
-      <itunes:summary>
-        <![CDATA[<hr style="clear:both" />
-
-<p><img src="https://img.youtube.com/vi/zaH_Lvr1PmM/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=zaH_Lvr1PmM">https://www.youtube.com/watch?v=zaH_Lvr1PmM</a></p><h1>值得閱讀的理由</h1><ul><li>從訊號、螢幕與拍照等日常體驗，理解麒麟晶片如何影響手機使用感受。</li><li>介紹「邏輯折疊」的設計思路，說明在製程受限時如何透過架構創新改善效能與功耗。</li><li>呈現華為自研晶片在通訊、影像與手機端 AI 等方面的整合與應用。</li></ul><hr /><h1>摘要</h1><h2>從日常體驗看晶片整合</h2><p>作者以麒麟晶片溝通會的內容為主軸，說明華為如何將晶片與手機系統、天線及其他硬體深度整合。為改善通訊表現，華為透過實驗室模擬與外場測試調校策略，並讓基帶、射頻、天線和系統協同運作；據影片介紹，這些做法可在弱網環境提升訊號，並支援高精度定位。Mate 70 全系列也支援「四卡三待」，仰賴多個系統環節共同排程。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202508/file-cache/zaH_Lvr1PmM_191.jpg" /></p><h2>螢幕、影像與 AI 能力</h2><p>在顯示方面，晶片將 AI-HDR 與廣色域處理整合至內建 DPU，並透過主晶片處理校準資料，改善雙層 OLED 在低亮度下可能出現的偏色與發花。影像方面，ISP 效能提升，支援高像素即時拍攝及高動態範圍；外接的 10 倍真光學變焦鏡頭模組，則可由獨立 NPU 與影像演算法協助處理。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202508/file-cache/zaH_Lvr1PmM_302.jpg" /></p><p>作者接著介紹 NPU 的提升與低功耗微核，後者可支援眼動翻頁、注視時保持螢幕亮起等常駐感應功能。透過 MoE 架構、稀疏化加載與量化技術，手機也能以較少記憶體運行大型模型；影片指出，30B 參數模型的運行記憶體需求可壓至約 2.5GB，並降低運算功耗。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202508/file-cache/zaH_Lvr1PmM_467.jpg" /></p><h2>「邏輯折疊」與麒麟的發展方向</h2><p>面對製程微縮受限，華為採用<strong>邏輯折疊</strong>三維架構，透過雙層堆疊擴大快取與並行計算能力，縮短資料傳輸路徑，以改善功耗、發熱及多任務和影像處理效率。作者將這項技術視為一條仍可持續演進的路線，並提到麒麟 9020 已初步驗證其設計效益。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202508/file-cache/zaH_Lvr1PmM_599.jpg" /></p><p>最後，作者回顧麒麟晶片從受制約後恢復與追趕，到透過架構創新探索新方向的過程。他認為，儘管目前在幾何微縮方面受到限制，邏輯折疊仍可能為未來發展開啟新的道路；並表示影片呈現的內容只是現場資訊的一部分。</p><hr /></final><hr />
-
-<hr style="clear:both" />
-=============
-<p><a href="https://www.youtube.com/watch?v=zaH_Lvr1PmM">https://www.youtube.com/watch?v=zaH_Lvr1PmM</a></p><p>华为为什么坚持自己做芯片？究竟能让手机好用在哪儿？这期视频，我们从信号好不好、拍照快不快这些日常体验入手，看看麒麟芯片在背后做了什么？再聊聊“逻辑折叠”这个听起来很复杂的技术，它到底解决了什么问题？</p>]]>
-      </itunes:summary>
-      <description>
-        <![CDATA[<hr style="clear:both" />
-
-<p><img src="https://img.youtube.com/vi/zaH_Lvr1PmM/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=zaH_Lvr1PmM">https://www.youtube.com/watch?v=zaH_Lvr1PmM</a></p><h1>值得閱讀的理由</h1><ul><li>從訊號、螢幕與拍照等日常體驗，理解麒麟晶片如何影響手機使用感受。</li><li>介紹「邏輯折疊」的設計思路，說明在製程受限時如何透過架構創新改善效能與功耗。</li><li>呈現華為自研晶片在通訊、影像與手機端 AI 等方面的整合與應用。</li></ul><hr /><h1>摘要</h1><h2>從日常體驗看晶片整合</h2><p>作者以麒麟晶片溝通會的內容為主軸，說明華為如何將晶片與手機系統、天線及其他硬體深度整合。為改善通訊表現，華為透過實驗室模擬與外場測試調校策略，並讓基帶、射頻、天線和系統協同運作；據影片介紹，這些做法可在弱網環境提升訊號，並支援高精度定位。Mate 70 全系列也支援「四卡三待」，仰賴多個系統環節共同排程。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202508/file-cache/zaH_Lvr1PmM_191.jpg" /></p><h2>螢幕、影像與 AI 能力</h2><p>在顯示方面，晶片將 AI-HDR 與廣色域處理整合至內建 DPU，並透過主晶片處理校準資料，改善雙層 OLED 在低亮度下可能出現的偏色與發花。影像方面，ISP 效能提升，支援高像素即時拍攝及高動態範圍；外接的 10 倍真光學變焦鏡頭模組，則可由獨立 NPU 與影像演算法協助處理。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202508/file-cache/zaH_Lvr1PmM_302.jpg" /></p><p>作者接著介紹 NPU 的提升與低功耗微核，後者可支援眼動翻頁、注視時保持螢幕亮起等常駐感應功能。透過 MoE 架構、稀疏化加載與量化技術，手機也能以較少記憶體運行大型模型；影片指出，30B 參數模型的運行記憶體需求可壓至約 2.5GB，並降低運算功耗。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202508/file-cache/zaH_Lvr1PmM_467.jpg" /></p><h2>「邏輯折疊」與麒麟的發展方向</h2><p>面對製程微縮受限，華為採用<strong>邏輯折疊</strong>三維架構，透過雙層堆疊擴大快取與並行計算能力，縮短資料傳輸路徑，以改善功耗、發熱及多任務和影像處理效率。作者將這項技術視為一條仍可持續演進的路線，並提到麒麟 9020 已初步驗證其設計效益。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202508/file-cache/zaH_Lvr1PmM_599.jpg" /></p><p>最後，作者回顧麒麟晶片從受制約後恢復與追趕，到透過架構創新探索新方向的過程。他認為，儘管目前在幾何微縮方面受到限制，邏輯折疊仍可能為未來發展開啟新的道路；並表示影片呈現的內容只是現場資訊的一部分。</p><hr /></final><hr />
-
-<hr style="clear:both" />
-=============
-<p><a href="https://www.youtube.com/watch?v=zaH_Lvr1PmM">https://www.youtube.com/watch?v=zaH_Lvr1PmM</a></p><p>华为为什么坚持自己做芯片？究竟能让手机好用在哪儿？这期视频，我们从信号好不好、拍照快不快这些日常体验入手，看看麒麟芯片在背后做了什么？再聊聊“逻辑折叠”这个听起来很复杂的技术，它到底解决了什么问题？</p>]]>
-      </description>
-      <content:encoded><![CDATA[<hr style="clear:both" />
-
-<p><img src="https://img.youtube.com/vi/zaH_Lvr1PmM/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=zaH_Lvr1PmM">https://www.youtube.com/watch?v=zaH_Lvr1PmM</a></p><h1>值得閱讀的理由</h1><ul><li>從訊號、螢幕與拍照等日常體驗，理解麒麟晶片如何影響手機使用感受。</li><li>介紹「邏輯折疊」的設計思路，說明在製程受限時如何透過架構創新改善效能與功耗。</li><li>呈現華為自研晶片在通訊、影像與手機端 AI 等方面的整合與應用。</li></ul><hr /><h1>摘要</h1><h2>從日常體驗看晶片整合</h2><p>作者以麒麟晶片溝通會的內容為主軸，說明華為如何將晶片與手機系統、天線及其他硬體深度整合。為改善通訊表現，華為透過實驗室模擬與外場測試調校策略，並讓基帶、射頻、天線和系統協同運作；據影片介紹，這些做法可在弱網環境提升訊號，並支援高精度定位。Mate 70 全系列也支援「四卡三待」，仰賴多個系統環節共同排程。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202508/file-cache/zaH_Lvr1PmM_191.jpg" /></p><h2>螢幕、影像與 AI 能力</h2><p>在顯示方面，晶片將 AI-HDR 與廣色域處理整合至內建 DPU，並透過主晶片處理校準資料，改善雙層 OLED 在低亮度下可能出現的偏色與發花。影像方面，ISP 效能提升，支援高像素即時拍攝及高動態範圍；外接的 10 倍真光學變焦鏡頭模組，則可由獨立 NPU 與影像演算法協助處理。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202508/file-cache/zaH_Lvr1PmM_302.jpg" /></p><p>作者接著介紹 NPU 的提升與低功耗微核，後者可支援眼動翻頁、注視時保持螢幕亮起等常駐感應功能。透過 MoE 架構、稀疏化加載與量化技術，手機也能以較少記憶體運行大型模型；影片指出，30B 參數模型的運行記憶體需求可壓至約 2.5GB，並降低運算功耗。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202508/file-cache/zaH_Lvr1PmM_467.jpg" /></p><h2>「邏輯折疊」與麒麟的發展方向</h2><p>面對製程微縮受限，華為採用<strong>邏輯折疊</strong>三維架構，透過雙層堆疊擴大快取與並行計算能力，縮短資料傳輸路徑，以改善功耗、發熱及多任務和影像處理效率。作者將這項技術視為一條仍可持續演進的路線，並提到麒麟 9020 已初步驗證其設計效益。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202508/file-cache/zaH_Lvr1PmM_599.jpg" /></p><p>最後，作者回顧麒麟晶片從受制約後恢復與追趕，到透過架構創新探索新方向的過程。他認為，儘管目前在幾何微縮方面受到限制，邏輯折疊仍可能為未來發展開啟新的道路；並表示影片呈現的內容只是現場資訊的一部分。</p><hr /></final><hr />
-
-<hr style="clear:both" />
-=============
-<p><a href="https://www.youtube.com/watch?v=zaH_Lvr1PmM">https://www.youtube.com/watch?v=zaH_Lvr1PmM</a></p><p>华为为什么坚持自己做芯片？究竟能让手机好用在哪儿？这期视频，我们从信号好不好、拍照快不快这些日常体验入手，看看麒麟芯片在背后做了什么？再聊聊“逻辑折叠”这个听起来很复杂的技术，它到底解决了什么问题？</p>]]></content:encoded>
-      <itunes:image href="https://i.ytimg.com/vi/zaH_Lvr1PmM/hqdefault.jpg"/>
-      <pubDate>2026-10-31T17:21:59.000Z</pubDate>
     </item></channel>
 </rss>
